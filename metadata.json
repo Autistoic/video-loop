@@ -1,0 +1,5 @@
+{
+  "name": "Video Looper & Speed Controller",
+  "description": "Upload a video, select a section to loop, and adjust its playback speed. A simple tool for detailed video analysis or creative looping.",
+  "requestFramePermissions": []
+}
